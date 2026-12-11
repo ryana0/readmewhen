@@ -2,3 +2,139 @@
     padding: 0;
     margin: 0;
 }
+/* 
+body {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+} */
+
+#body1 {
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 15% 70% 15%;
+    grid-template-rows: 25% 60% 15%;
+    /* background-image: url('./assets/sf.jpg'); */
+    background-color: black;
+    background-position: center 20%;
+    background-size: 100%;
+}
+
+@media (max-width: 1500px) {
+    #body1 {
+        grid-template-columns: 100% !important;
+        grid-template-rows: 5% 95% !important;
+        height: 100% !important;
+    }
+
+    #header {
+        font-size: 7vw !important;
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+    }
+
+    #main {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        width: 50% !important;
+    }
+
+    #body2 {
+        grid-template-columns: 5% 95% 5% !important;
+        grid-template-rows: 10% 65% 10% 15% !important;
+    }
+
+    #back {
+        font-size: 6vw !important;
+    }
+
+    #entry {
+        font-size: 5.5vw !important;
+        height: 100% !important;
+    }
+
+    audio {
+        width: 60vw !important;
+        grid-row: 3 !important;
+    }
+}
+
+#body2 {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    grid-template-columns: 20% 60% 20%;
+    grid-template-rows: 15% 60% 10% 15%;
+    background-color: black;
+}
+
+#header {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    font-size: 3.5vw;
+    font-family: Roboto;
+    color: white;
+}
+
+#main {
+    grid-row: 2;
+    grid-column: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1vh;
+}
+
+.button {
+    font-size: 2.5vh;
+    /* border-radius: 10px; */
+    padding: 0.75vh 1.5vh 0.75vh 1.5vh;
+    background-color: rgb(189, 189, 189);
+    width: fit-content;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.button:hover {
+    background-color: rgb(119, 0, 0);
+    background-size: 50%;
+    background-position: center 40%;
+    color: white;
+}
+
+#entry {
+    grid-column: 2;
+    grid-row: 2;
+    width: 80%;
+    height: 90%;
+    border: 2px solid white;
+    align-self: start;
+    justify-self: center;
+    padding: 1.5vw 1.5vw 1.5vw 1.5vw;
+    font-size: 1.5vw;
+    overflow-y: scroll;
+    color: white;
+    scrollbar-color: white black;
+}
+
+audio {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: center;
+    align-self: center;
+    width: 30vw;
+}
+
+#back {
+    font-size: 3vw;
+    align-self: center;
+    padding-left: 3.5vw;
+    cursor: pointer;
+    color: white;
+}
