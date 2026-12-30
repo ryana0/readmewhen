@@ -119,7 +119,7 @@ for(i=0;i<list.length;i++) {
         body1.style.display = 'none'
         body2.style.display = 'grid'
         entry.innerHTML = entries[hello.target.getAttribute('index')]
-        audio.src = './assets/' + hello.target.getAttribute('index') + '.mp3'
+        audio.src = './assets/' + hello.target.getAttribute('index') + '.m4a'
     })
     buttonContainer.appendChild(newButton)
 }
